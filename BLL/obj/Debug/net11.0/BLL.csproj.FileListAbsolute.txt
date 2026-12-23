@@ -1,0 +1,17 @@
+C:\Users\usuario\Downloads\CasaJacinto\BLL\bin\Debug\net11.0\BLL.deps.json
+C:\Users\usuario\Downloads\CasaJacinto\BLL\bin\Debug\net11.0\BLL.dll
+C:\Users\usuario\Downloads\CasaJacinto\BLL\bin\Debug\net11.0\BLL.pdb
+C:\Users\usuario\Downloads\CasaJacinto\BLL\bin\Debug\net11.0\BE.dll
+C:\Users\usuario\Downloads\CasaJacinto\BLL\bin\Debug\net11.0\DAL.dll
+C:\Users\usuario\Downloads\CasaJacinto\BLL\bin\Debug\net11.0\BE.pdb
+C:\Users\usuario\Downloads\CasaJacinto\BLL\bin\Debug\net11.0\DAL.pdb
+C:\Users\usuario\Downloads\CasaJacinto\BLL\obj\Debug\net11.0\BLL.csproj.AssemblyReference.cache
+C:\Users\usuario\Downloads\CasaJacinto\BLL\obj\Debug\net11.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Downloads\CasaJacinto\BLL\obj\Debug\net11.0\BLL.AssemblyInfoInputs.cache
+C:\Users\usuario\Downloads\CasaJacinto\BLL\obj\Debug\net11.0\BLL.AssemblyInfo.cs
+C:\Users\usuario\Downloads\CasaJacinto\BLL\obj\Debug\net11.0\BLL.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Downloads\CasaJacinto\BLL\obj\Debug\net11.0\BLL.csproj.Up2Date
+C:\Users\usuario\Downloads\CasaJacinto\BLL\obj\Debug\net11.0\BLL.dll
+C:\Users\usuario\Downloads\CasaJacinto\BLL\obj\Debug\net11.0\refint\BLL.dll
+C:\Users\usuario\Downloads\CasaJacinto\BLL\obj\Debug\net11.0\BLL.pdb
+C:\Users\usuario\Downloads\CasaJacinto\BLL\obj\Debug\net11.0\ref\BLL.dll

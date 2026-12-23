@@ -1,0 +1,6 @@
+C:\Users\usuario\Downloads\CasaJacinto\Publicacion\CasaJacinto.pdb
+C:\Users\usuario\Downloads\CasaJacinto\Publicacion\BE.pdb
+C:\Users\usuario\Downloads\CasaJacinto\Publicacion\BLL.pdb
+C:\Users\usuario\Downloads\CasaJacinto\Publicacion\DAL.pdb
+C:\Users\usuario\Downloads\CasaJacinto\Publicacion\Resources\casa_jacinto.jpg
+C:\Users\usuario\Downloads\CasaJacinto\Publicacion\CasaJacinto.exe

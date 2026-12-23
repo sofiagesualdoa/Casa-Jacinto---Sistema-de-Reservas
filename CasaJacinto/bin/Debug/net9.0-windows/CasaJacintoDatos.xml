@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CasaJacintoDB xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Clientes>
+    <BECliente>
+      <Id>1</Id>
+      <DNI>12345678</DNI>
+      <NombreCompleto>Brian Lemos</NombreCompleto>
+      <Telefono>aaaaaa</Telefono>
+      <Comentario>Clientes fieles</Comentario>
+    </BECliente>
+    <BECliente>
+      <Id>2</Id>
+      <DNI>1122334</DNI>
+      <NombreCompleto>lucas</NombreCompleto>
+      <Telefono>-</Telefono>
+      <Comentario>amigo de brian</Comentario>
+    </BECliente>
+    <BECliente>
+      <Id>3</Id>
+      <DNI>18118401</DNI>
+      <NombreCompleto>alberto gesualdo</NombreCompleto>
+      <Telefono>1152591629</Telefono>
+      <Comentario>cobrar sabanas</Comentario>
+    </BECliente>
+    <BECliente>
+      <Id>4</Id>
+      <DNI>1234567</DNI>
+      <NombreCompleto>aaaaa</NombreCompleto>
+      <Telefono>aaaaaa</Telefono>
+      <Comentario>aaaa</Comentario>
+    </BECliente>
+  </Clientes>
+  <Temporadas>
+    <BETemporada>
+      <Id>1</Id>
+      <Nombre>2027</Nombre>
+      <AnioFin>2027</AnioFin>
+    </BETemporada>
+  </Temporadas>
+  <Reservas>
+    <BEReserva>
+      <Id>2</Id>
+      <TemporadaId>1</TemporadaId>
+      <Departamento>2</Departamento>
+      <FechaEntrada>2026-12-29T00:00:00</FechaEntrada>
+      <FechaSalida>2027-01-06T00:00:00</FechaSalida>
+      <DiasTotales>8</DiasTotales>
+      <PrecioFinal>700000.00</PrecioFinal>
+      <Sena>200000.00</Sena>
+      <DniCliente>1122334</DniCliente>
+      <NombreCliente>lucas</NombreCliente>
+    </BEReserva>
+    <BEReserva>
+      <Id>3</Id>
+      <TemporadaId>1</TemporadaId>
+      <Departamento>1</Departamento>
+      <FechaEntrada>2026-12-29T00:00:00</FechaEntrada>
+      <FechaSalida>2027-01-08T00:00:00</FechaSalida>
+      <DiasTotales>10</DiasTotales>
+      <PrecioFinal>780000.00</PrecioFinal>
+      <Sena>0</Sena>
+      <DniCliente>12345678</DniCliente>
+      <NombreCliente>Brian Lemos</NombreCliente>
+    </BEReserva>
+  </Reservas>
+</CasaJacintoDB>
